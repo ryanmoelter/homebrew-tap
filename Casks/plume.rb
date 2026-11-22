@@ -1,6 +1,6 @@
 cask "plume" do
-  version "0.19.1"
-  sha256 "85e28101c7874a422c9fccd68367194b55c26a973698c676647c9e810f88e771"
+  version "0.20.0"
+  sha256 "f8f0e1e42bcb8af363b630e718022b41da7abb3d4484c32cf5380df781302070"
 
   url "https://github.com/ryanmoelter/plume/releases/download/v#{version}/Plume-#{version}.dmg"
   name "Plume"
